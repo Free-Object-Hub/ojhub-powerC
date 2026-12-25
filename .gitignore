@@ -1,0 +1,5 @@
+ojhub-powerc
+*.o
+*.db*
+imgs/
+versions/
